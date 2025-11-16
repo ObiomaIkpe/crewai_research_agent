@@ -1,0 +1,23 @@
+# Python Virtual Environment
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+# IDE and Editor Files
+.vscode/ # VS Code settings and launch configurations
+.idea/   # PyCharm/IntelliJ settings
+
+# Environment variables and API keys
+.env
+*.env
+
+# Local CrewAI Output
+output_article.md

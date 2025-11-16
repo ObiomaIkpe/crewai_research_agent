@@ -1,0 +1,9 @@
+
+crewai
+crewai-tools
+fastapi
+uvicorn
+pydantic
+python-dotenv
+litellm
+google-genai

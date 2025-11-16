@@ -1,0 +1,19 @@
+2. Build the Docker Image
+Run this command in your project's root directory:
+
+Bash
+
+docker build -t content-crew-api .
+3. Run the Container Locally (Deployment Test)
+To simulate a cloud deployment, run the container and pass your API Keys as environment variables (since the container doesn't read the local .env file).
+
+Bash
+
+docker run -d -p 8000:8000 \
+-e GEMINI_API_KEY="YOUR_ACTUAL_GEMINI_KEY" \
+-e SERPER_API_KEY="YOUR_ACTUAL_SERPER_KEY" \
+-e OPENAI_API_KEY="dummy_key_to_stop_crash" \
+--name crew-service content-crew-api
+You can now test the service using the same curl command against the container running in the background. If this works, you have a deployable asset!
+
+The next steps after successful local containerization are choosing a cloud provider (like Google Cloud Run or AWS ECS) and pushing your Docker image to a Container Registry (like Google Artifact Registry or Docker Hub) for live deployment.
